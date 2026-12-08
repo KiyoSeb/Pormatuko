@@ -3,7 +3,7 @@ const $ = s => document.getElementById(s);
 
 // ----- PUT YOUR REAL DETAILS HERE -----
 const CONTACT = {
-  facebookName: "PormaTika",                       // name shown on the card
+  facebookName: "Pormatuko",                       // name shown on the card
   facebookUrl:  "https://www.facebook.com/zuck",                                // e.g. "https://www.facebook.com/yourpage"
   email:        "pormatika@gmail.com",           // your email address
   whatsapp:     "+63 912 3456 789",                // your WhatsApp number, with +63

@@ -18,7 +18,7 @@ if (!p){
   $("pdp").hidden = true;
   $("not-found").hidden = false;
 } else {
-  document.title = `${p.name} | PormaTika`;
+  document.title = `${p.name} | Pormatuko`;
   $("crumb-cat").innerHTML = `<a href="products.html?category=${encodeURIComponent(p.category)}">${p.category}</a>`;
   $("crumb-name").textContent = p.name;
   $("p-img").src = `img/${p.img}.jpg`;
@@ -73,12 +73,12 @@ if (!p){
         <tr><td>28</td><td>28–29</td><td>36</td><td>30</td></tr><tr><td>30</td><td>30–31</td><td>38</td><td>30</td></tr>
         <tr><td>32</td><td>32–33</td><td>40</td><td>31</td></tr><tr><td>34</td><td>34–35</td><td>42</td><td>31</td></tr>
         <tr><td>36</td><td>36–37</td><td>44</td><td>32</td></tr></tbody></table></div>
-       <p class="guide-note">Sample measurements. Replace with PormaTika's actual sizing.</p>`
+       <p class="guide-note">Sample measurements. Replace with Pormatuko's actual sizing.</p>`
     : `<div class="table-wrap"><table class="guide"><thead><tr><th>Size</th><th>Chest (in)</th><th>Length (in)</th><th>Shoulder (in)</th></tr></thead><tbody>
         <tr><td>XS</td><td>36</td><td>26</td><td>16</td></tr><tr><td>S</td><td>38</td><td>27</td><td>17</td></tr>
         <tr><td>M</td><td>40</td><td>28</td><td>18</td></tr><tr><td>L</td><td>42</td><td>29</td><td>19</td></tr>
         <tr><td>XL</td><td>44</td><td>30</td><td>20</td></tr><tr><td>2XL</td><td>46</td><td>31</td><td>21</td></tr></tbody></table></div>
-       <p class="guide-note">Sample measurements. Replace with PormaTika's actual sizing.</p>`;
+       <p class="guide-note">Sample measurements. Replace with Pormatuko's actual sizing.</p>`;
 
   // Reviews tab: this product's reviews from reviews-data.js
   const mine = (typeof REVIEWS !== "undefined" ? REVIEWS : []).filter(r => r.product === p.id).sort((x, y) => y.date.localeCompare(x.date));

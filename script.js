@@ -2,7 +2,7 @@
 const TOP_SELLING = ["stellar-identity-tee", "purr-matika", "langit-tee", "tamis-tee"];
 const reviews = [
   {name:"Sarah M.", rating:5, text:"Ang ganda ng quality! Malambot yung tela at sakto yung fit. Nag-order ulit ako ng dalawa pang shirts."},
-  {name:"Alex K.", rating:5, text:"Hirap akong maghanap ng damit na bagay sa style ko until I found PormaTika. Swak sa lahat ng lakad, from office to gimik."},
+  {name:"Alex K.", rating:5, text:"Hirap akong maghanap ng damit na bagay sa style ko until I found Pormatuko. Swak sa lahat ng lakad, from office to gimik."},
   {name:"James L.", rating:5, text:"Fast delivery, maayos yung packaging, at exactly like the photos. Solid din yung COD option."},
   {name:"Mooen R.", rating:4, text:"Love the print quality. Oversized talaga kaya check the size guide muna. Babalik ako for the next drop."},
   {name:"Bea T.", rating:5, text:"Sobrang dami ng compliments nung sinuot ko yung tee. Matikas talaga!"}
