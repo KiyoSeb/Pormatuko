@@ -12,14 +12,14 @@ document.addEventListener("click", e => {
 });
 $("burger").onclick = () => { $("mmenu").hidden = !$("mmenu").hidden; $("burger").setAttribute("aria-expanded", String(!$("mmenu").hidden)); };
 
-// ----- Settings (sample values — change to PormaTika's real rules)
+// ----- Settings (sample values — change to Pormatuko's real rules)
 const FEE_FIRST_ITEM = 50;        // delivery fee for the first item
 const FEE_EXTRA_ITEM = 45;        // each additional item: ₱50 less 10%
 
 // Demo payment details shown at checkout — replace with real ones
 const PAYMENT_DETAILS = {
-  "Bank Transfer": "BDO Savings · Account name: PormaTika · Account no. 0012 3456 7890 (demo)",
-  "GCash": "GCash name: PormaTika · Number: 0912 345 6789 (demo)",
+  "Bank Transfer": "BDO Savings · Account name: Pormatuko · Account no. 0012 3456 7890 (demo)",
+  "GCash": "GCash name: Pormatuko · Number: 0912 345 6789 (demo)",
   "PayPal": "Send to pormatika@gmail.com (demo)"
 };
 const PROMO_CODES = { "PORMA20": 0.20 };   // code: discount (0.20 = 20% off)
