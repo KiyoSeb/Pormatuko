@@ -1,0 +1,41 @@
+/* Contact Us page styles — loaded after style.css */
+[hidden]{display:none!important}
+footer{padding-top:64px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--muted);font-size:15px;padding-bottom:32px}
+.crumbs a:hover{color:var(--ink)}
+.crumbs b{color:var(--ink);font-weight:500}
+.c-hero{background:var(--soft)}
+.c-hero .wrap{padding-block:24px clamp(40px,6vw,72px);display:grid;gap:16px}
+.c-hero h1{font-size:clamp(36px,6vw,64px)}
+.lead{margin:0;font-size:clamp(17px,1.6vw,20px);color:#3d3d3d;max-width:56ch}
+
+.c-body{display:grid;gap:24px;padding-block:clamp(40px,6vw,64px);align-items:start}
+.channels{display:grid;gap:14px}
+.channel{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;transition:border-color .2s}
+.channel:hover{border-color:var(--ink)}
+.ch-icon{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center}
+.ch-text{display:grid;gap:2px;min-width:0}
+.ch-text b{font-size:18px}
+.ch-text span{color:var(--muted);overflow-wrap:anywhere;user-select:all}
+.ch-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.ch-btn{height:40px;padding:0 16px;border-radius:62px;background:var(--soft);font-size:14px;font-weight:500;display:inline-flex;align-items:center}
+.ch-btn:hover{background:#e6e3e3}
+.ch-btn.dark{background:var(--ink);color:var(--paper)}
+.ch-btn.dark:hover{background:#222}
+
+.c-form{border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,28px);display:grid;gap:14px}
+.c-form h2{margin:0 0 4px;font-size:clamp(20px,2vw,24px)}
+.c-form label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.c-form input,.c-form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--soft);border:1px solid transparent;border-radius:12px;padding:12px 14px;outline:none;resize:vertical}
+.c-form input:focus,.c-form textarea:focus{border-color:var(--ink)}
+.c-form .btn{justify-self:start}
+.form-err{margin:0;color:var(--sale);font-size:14px}
+.form-ok{margin:0;color:var(--ok);font-size:14px;font-weight:500}
+.form-err:empty,.form-ok:empty{display:none}
+
+.c-faq{padding-bottom:clamp(40px,6vw,64px)}
+.c-faq p{margin:0;padding:20px 24px;background:var(--soft);border-radius:var(--r);color:var(--muted)}
+.c-faq a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:560px){.channel{grid-template-columns:auto 1fr}.ch-actions{grid-column:1/-1;justify-content:flex-start}}
+@media (min-width:900px){.c-body{grid-template-columns:1fr 1fr;gap:32px}}

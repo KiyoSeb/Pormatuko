@@ -1,0 +1,36 @@
+/* About Us page styles — loaded after style.css */
+[hidden]{display:none!important}
+footer{padding-top:64px}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--muted);font-size:15px;padding-bottom:32px}
+.crumbs a:hover{color:var(--ink)}
+.crumbs b{color:var(--ink);font-weight:500}
+.eyebrow{margin:0;font-size:13px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eyebrow.light{color:#b5b5b5}
+
+.a-hero{background:var(--soft)}
+.a-hero .wrap{padding-block:24px clamp(48px,7vw,88px);display:grid;gap:18px}
+.a-hero h1{font-size:clamp(36px,6vw,64px);max-width:14ch}
+.lead{margin:0;font-size:clamp(17px,1.6vw,20px);color:#3d3d3d;max-width:60ch}
+
+.a-pillars{display:grid;gap:16px;padding-top:clamp(40px,6vw,64px)}
+.pillar{border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:12px;align-content:start}
+.pillar p:last-child{margin:0;font-size:clamp(17px,1.5vw,19px);line-height:1.45}
+@media (min-width:800px){.a-pillars{grid-template-columns:repeat(3,1fr);gap:20px}}
+.team-intro{margin:-16px 0 28px;color:var(--muted);max-width:65ch}
+.goal-logo{width:72px;filter:invert(1)}
+.a-team{padding-block:clamp(48px,7vw,72px)}
+.a-team h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:32px}
+.team{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.member{border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:14px;justify-items:start;transition:border-color .2s,transform .2s}
+.member:hover{border-color:var(--ink);transform:translateY(-2px)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-family:var(--f-display);font-stretch:125%;font-weight:900;font-size:22px}
+.member:nth-child(odd) .avatar{background:var(--ink);color:var(--paper)}
+.member b{font-size:clamp(17px,1.6vw,20px)}
+
+.a-goal{padding-bottom:clamp(40px,6vw,64px)}
+.goal-card{background:var(--ink);color:var(--paper);border-radius:var(--r);padding:clamp(28px,5vw,56px);display:grid;gap:20px;justify-items:start}
+.goal-text{margin:0;font-family:var(--f-display);font-stretch:125%;font-weight:800;font-size:clamp(22px,3vw,34px);line-height:1.2;max-width:28ch;text-wrap:balance}
+.btn-light{background:var(--paper);color:var(--ink)}
+.btn-light:hover{background:var(--soft)}
+
+@media (min-width:768px){.team{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}

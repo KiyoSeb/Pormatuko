@@ -1,0 +1,62 @@
+<!-- Paste this whole file into your EmailJS template: Email Templates > your template > Edit Content > Code Editor (</>) -->
+<div style="background:#f2f2f2;padding:24px 12px;font-family:Arial,Helvetica,sans-serif;color:#111;">
+  <div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden;">
+
+    <div style="background:#111111;padding:22px 24px;text-align:center;">
+      <div style="font-size:24px;font-weight:900;letter-spacing:2px;color:#ffffff;">PORMA<span style="color:#d9d9d9;">TIKA</span></div>
+      <div style="font-size:12px;color:#aaaaaa;margin-top:4px;">Style that speaks for you</div>
+    </div>
+
+    <div style="padding:28px 24px 8px;">
+      <h1 style="margin:0 0 8px;font-size:22px;">Salamat, {{to_name}}! Your order is placed.</h1>
+      <p style="margin:0;color:#555;font-size:14px;line-height:1.5;">
+        We received your order on {{order_date}}. Please complete your payment below so we can start preparing your items.
+      </p>
+      <p style="margin:16px 0 0;font-size:14px;"><b>Order number:</b> {{order_id}}</p>
+    </div>
+
+    <div style="padding:16px 24px 0;">
+      <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#777;margin-bottom:8px;">Your order</div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:14px;">
+        {{#orders}}
+        <tr>
+          <td style="padding:12px 0;border-bottom:1px solid #eeeeee;">
+            <div style="font-weight:bold;">{{name}}</div>
+            <div style="color:#777;font-size:13px;">{{variant}} &middot; Qty {{units}}</div>
+          </td>
+          <td style="padding:12px 0;border-bottom:1px solid #eeeeee;text-align:right;white-space:nowrap;font-weight:bold;">{{price}}</td>
+        </tr>
+        {{/orders}}
+      </table>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;margin-top:10px;">
+        <tr><td style="padding:4px 0;color:#555;">Subtotal</td><td style="padding:4px 0;text-align:right;">{{subtotal}}</td></tr>
+        <tr><td style="padding:4px 0;color:#555;">Discount</td><td style="padding:4px 0;text-align:right;">{{discount}}</td></tr>
+        <tr><td style="padding:4px 0;color:#555;">Delivery fee</td><td style="padding:4px 0;text-align:right;">{{shipping}}</td></tr>
+        <tr><td style="padding:12px 0 4px;font-size:18px;font-weight:bold;border-top:2px solid #111;">Total to pay</td><td style="padding:12px 0 4px;font-size:18px;font-weight:bold;text-align:right;border-top:2px solid #111;">{{order_total}}</td></tr>
+      </table>
+    </div>
+
+    <div style="margin:22px 24px 0;background:#f6f6f6;border-radius:12px;padding:16px 18px;">
+      <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#777;margin-bottom:6px;">How to pay</div>
+      <div style="font-size:16px;font-weight:bold;margin-bottom:6px;">{{payment_method}}</div>
+      <div style="font-size:14px;line-height:1.5;">{{payment_details}}</div>
+      <ol style="margin:12px 0 0;padding-left:18px;font-size:13px;color:#555;line-height:1.6;">
+        <li>Send exactly <b>{{order_total}}</b> using the details above.</li>
+        <li>Keep a screenshot of your receipt.</li>
+        <li>Reply to this email with the screenshot and your order number <b>{{order_id}}</b>.</li>
+      </ol>
+    </div>
+
+    <div style="margin:16px 24px 0;font-size:14px;line-height:1.6;">
+      <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#777;margin-bottom:6px;">Delivery</div>
+      {{to_name}}<br>{{delivery_address}}<br>{{phone}}<br>
+      <span style="color:#777;font-size:13px;">Delivery takes 4-7 days within the Philippines.</span>
+    </div>
+
+    <div style="padding:24px;margin-top:20px;border-top:1px solid #eeeeee;text-align:center;font-size:12px;color:#888;line-height:1.6;">
+      Questions? Reply to this email or message us on Facebook.<br>
+      PormaTika &copy; 2026. This was a joke order, no real payment is needed.
+    </div>
+  </div>
+</div>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cart | PormaTika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cart.css">
+</head>
+<body>
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="">PORMA<span>TIKA</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <label class="search" for="q">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search for products...">
+    </label>
+    <div class="icons">
+      <a class="icon-btn search-m" aria-label="Search" href="products.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <a class="icon-btn" aria-label="Cart" href="cart.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="badge" id="cart-n" data-n="0">0</span></a>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mmenu" hidden>
+    <div class="wrap">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="faq.html">FAQs</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap cartpg">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><b>Cart</b></nav>
+  <h1 class="display">Your Cart</h1>
+
+  <div class="cart-grid" id="cart-full">
+    <section class="cart-list" id="cart-list" aria-label="Items in your cart"></section>
+
+    <aside class="summary" aria-label="Order summary">
+      <h2>Order Summary</h2>
+      <div class="sum-rows">
+        <div class="sum-row"><span>Subtotal</span><b id="s-sub"></b></div>
+        <div class="sum-row" id="s-disc-row" hidden><span>Discount (<span id="s-code"></span>)</span><b class="minus" id="s-disc"></b></div>
+        <div class="sum-row"><span>Delivery fee</span><b id="s-ship"></b></div>
+        <p class="ship-note" id="ship-note"></p>
+        <div class="sum-row total"><span>Total</span><b id="s-total"></b></div>
+      </div>
+
+      <form class="promo-form" id="promo-form" novalidate>
+        <label class="field" for="promo-in">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8" r="1.5"/></svg>
+          <input id="promo-in" placeholder="Add promo code" autocomplete="off">
+        </label>
+        <button class="btn" type="submit">Apply</button>
+      </form>
+      <p class="promo-msg" id="promo-msg" aria-live="polite"></p>
+
+      <button class="btn checkout" id="to-checkout">Go to Checkout <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+
+      <form class="checkout-form" id="checkout-form" hidden novalidate>
+        <h3>Delivery details</h3>
+        <label for="c-name">Full name<input id="c-name" autocomplete="name"></label>
+        <label for="c-email">Email (your order confirmation goes here)<input id="c-email" type="email" inputmode="email" placeholder="juan@email.com" autocomplete="email"></label>
+        <label for="c-phone">Mobile number<input id="c-phone" inputmode="tel" placeholder="09XX XXX XXXX" autocomplete="tel"></label>
+        <label for="c-addr">Address<textarea id="c-addr" rows="3" placeholder="House no., street, barangay, city" autocomplete="street-address"></textarea></label>
+        <fieldset>
+          <legend>Payment</legend>
+          <label class="pay-opt"><input type="radio" name="pay" value="Bank Transfer" checked> Bank Transfer</label>
+          <label class="pay-opt"><input type="radio" name="pay" value="GCash"> GCash</label>
+          <label class="pay-opt"><input type="radio" name="pay" value="PayPal"> PayPal</label>
+        </fieldset>
+        <p class="pay-info" id="pay-info"></p>
+        <p class="form-err" id="c-err" aria-live="polite"></p>
+        <button class="btn checkout" id="place-order" type="submit">Place Order</button>
+      </form>
+    </aside>
+  </div>
+
+  <section class="cart-empty" id="cart-empty" hidden>
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 4h2l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>
+    <h2>Your cart is empty</h2>
+    <p>Browse our products and add something you like.</p>
+    <a class="btn" href="products.html">Shop Products</a>
+  </section>
+
+  <section class="cart-done" id="cart-done" hidden>
+    <div class="done-check"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>Salamat! Your order is placed.</h2>
+    <p id="done-text"></p>
+    <p class="demo-note" id="mail-status"></p>
+    <p class="demo-note">Just for a laugh: no real payment is taken and the account numbers are not real.</p>
+    <a class="btn" href="products.html">Continue Shopping</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="about">
+        <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="">PORMA<span>TIKA</span></a>
+        <p>Style that speaks for you. Fashionable, comfortable clothing that brings confidence to everyday life.</p>
+        <div class="socials">
+          <a href="contact.html" aria-label="Facebook">f</a>
+          <a href="contact.html" aria-label="Email">@</a>
+          <a href="contact.html" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="faq.html">FAQs</a></li></ul></div>
+    </div>
+    <div class="copy"><span>PormaTika © 2026. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script src="email-config.js"></script>
+<script src="products.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

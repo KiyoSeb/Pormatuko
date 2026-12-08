@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Us | PormaTika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="">PORMA<span>TIKA</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <label class="search" for="q">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search for products...">
+    </label>
+    <div class="icons">
+      <a class="icon-btn search-m" aria-label="Search" href="products.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <a class="icon-btn" aria-label="Cart" href="cart.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span class="badge" id="cart-n" data-n="0">0</span></a>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mmenu" hidden>
+    <div class="wrap">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="faq.html">FAQs</a>
+    </div>
+  </div>
+</header>
+
+<main class="contact">
+  <section class="c-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><b>Contact Us</b></nav>
+      <h1 class="display">Contact Us</h1>
+      <p class="lead">Questions about sizes, orders or delivery? Message us on any of these and we'll get back to you.</p>
+    </div>
+  </section>
+
+  <section class="wrap c-body">
+    <div class="channels" id="channels"></div>
+
+    <form class="c-form" id="c-form" novalidate>
+      <h2>Send us a message</h2>
+      <label for="m-name">Name<input id="m-name" autocomplete="name"></label>
+      <label for="m-email">Email<input id="m-email" type="email" autocomplete="email" placeholder="you@email.com"></label>
+      <label for="m-msg">Message<textarea id="m-msg" rows="5" placeholder="How can we help?"></textarea></label>
+      <p class="form-err" id="m-err" aria-live="polite"></p>
+      <button class="btn" type="submit">Send Message</button>
+      <p class="form-ok" id="m-ok" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="wrap c-faq">
+    <p>Looking for quick answers? <a href="faq.html">Read our FAQs</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="about">
+        <a class="logo" href="index.html"><img class="logo-mark" src="img/logo.svg" alt="">PORMA<span>TIKA</span></a>
+        <p>Style that speaks for you. Fashionable, comfortable clothing that brings confidence to everyday life.</p>
+        <div class="socials">
+          <a href="contact.html" aria-label="Facebook">f</a>
+          <a href="contact.html" aria-label="Email">@</a>
+          <a href="contact.html" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="faq.html">FAQs</a></li></ul></div>
+    </div>
+    <div class="copy"><span>PormaTika © 2026. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="products.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
